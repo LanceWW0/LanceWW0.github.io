@@ -5,7 +5,7 @@ description: Make volcanoes erupt in 3D and discover why some ooze and others ex
 permalink: /apps/volcano-lab/
 hero_background: /assets/images/apps/volcano-lab/hero-bg.jpg
 app_icon: /assets/images/apps/volcano-lab/logo.png
-app_store_url: https://apps.apple.com/app/idTODO  # TODO: set the real URL at launch (not linked while the coming-soon popup is on)
+app_store_url: https://apps.apple.com/us/app/volcano-lab-3d-eruptions/id6836950926
 last_updated: 2026-11-23
 ---
 
@@ -20,8 +20,7 @@ last_updated: 2026-11-23
       Make volcanoes erupt in 3D and discover why some ooze and others explode.
     </p>
     <div class="hero-ctas">
-      {% comment %}TODO at launch: replace this button with <a class="btn btn-primary" href="{{ page.app_store_url }}">Download on the App&nbsp;Store</a>, do the same for the "Get Volcano Lab" button, and delete the coming-soon popup at the bottom of this file.{% endcomment %}
-      <button type="button" class="btn btn-primary" data-store-trigger aria-haspopup="dialog" aria-controls="store-modal">Download</button>
+      <a class="btn btn-primary" href="{{ page.app_store_url }}">Download on the App&nbsp;Store</a>
       <a class="btn btn-ghost" href="#features">See features</a>
       <a class="btn btn-ghost" href="/apps/volcano-lab/privacy-policy/">Privacy&nbsp;policy</a>
       <a class="btn btn-ghost" href="/apps/volcano-lab/terms/">Terms&nbsp;of&nbsp;use</a>
@@ -123,7 +122,7 @@ last_updated: 2026-11-23
     <img src="/assets/images/apps/volcano-lab/6.png" alt="Relive famous volcanic eruptions: a Plinian column with the story of Vesuvius 79 AD" loading="lazy" decoding="async" width="552" height="1200">
     <img src="/assets/images/apps/volcano-lab/7.png" alt="Explore real volcanoes: a map of volcanoes across Asia and the Pacific with a search bar" loading="lazy" decoding="async" width="552" height="1200">
   </div>
-  <p class="app-cta"><button type="button" class="btn btn-primary" data-store-trigger aria-haspopup="dialog" aria-controls="store-modal">Get Volcano Lab</button></p>
+  <p class="app-cta"><a class="btn btn-primary" href="{{ page.app_store_url }}">Get Volcano Lab</a></p>
 </section>
 
 <!-- FAQ -->
@@ -166,22 +165,7 @@ last_updated: 2026-11-23
     </div>
     <div class="support-card">
       <h3>🔄 Version & updates</h3>
-      <p>Last updated: <time datetime="{{ page.last_updated }}">{{ page.last_updated }}</time>. Coming to the App Store in the next few days.</p>
+      <p>Last updated: <time datetime="{{ page.last_updated }}">{{ page.last_updated }}</time>. See the App Store for release notes.</p>
     </div>
   </div>
 </section>
-
-<!-- COMING SOON POPUP -->
-<div class="store-modal" id="store-modal" role="dialog" aria-modal="true" aria-labelledby="store-modal-title" aria-describedby="store-modal-desc" hidden>
-  <div class="store-modal-backdrop" data-store-close></div>
-  <div class="store-modal-card" role="document">
-    <button type="button" class="store-modal-close" aria-label="Close" data-store-close>&times;</button>
-    <h2 class="store-modal-title" id="store-modal-title">🌋 Coming very soon</h2>
-    <p class="store-modal-subtitle" id="store-modal-desc">Volcano Lab isn't on the App Store just yet. It will be available for iPhone in the next few days, so please check back soon.</p>
-    <div class="store-choices">
-      <button type="button" class="store-choice" data-store-close style="width: 100%; justify-content: center; font: inherit; cursor: pointer;">
-        <span class="store-choice-name">Got it</span>
-      </button>
-    </div>
-  </div>
-</div>

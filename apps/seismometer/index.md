@@ -5,7 +5,7 @@ description: Turn your phone into a live seismograph and see footsteps, doors, t
 permalink: /apps/seismometer/
 hero_background: /assets/images/apps/seismometer/hero-bg.jpg
 app_icon: /assets/images/apps/seismometer/logo.png
-app_store_url: https://apps.apple.com/app/idTODO  # TODO: set the real URL at launch (not linked while the coming-soon popup is on)
+app_store_url: https://apps.apple.com/us/app/seismometer-vibration-meter/id6839624733
 last_updated: 2026-11-26
 ---
 
@@ -20,8 +20,7 @@ last_updated: 2026-11-26
       Turn your phone into a live seismograph and see the vibrations around you.
     </p>
     <div class="hero-ctas">
-      {% comment %}TODO at launch: replace this button with <a class="btn btn-primary" href="{{ page.app_store_url }}">Download on the App&nbsp;Store</a>, do the same for the "Get Seismometer" button, and delete the coming-soon popup at the bottom of this file.{% endcomment %}
-      <button type="button" class="btn btn-primary" data-store-trigger aria-haspopup="dialog" aria-controls="store-modal">Download</button>
+      <a class="btn btn-primary" href="{{ page.app_store_url }}">Download on the App&nbsp;Store</a>
       <a class="btn btn-ghost" href="#features">See features</a>
       <a class="btn btn-ghost" href="/apps/seismometer/privacy-policy/">Privacy&nbsp;policy</a>
       <a class="btn btn-ghost" href="/apps/seismometer/terms/">Terms&nbsp;of&nbsp;use</a>
@@ -119,7 +118,7 @@ last_updated: 2026-11-26
     <img src="/assets/images/apps/seismometer/7.png" alt="Go wide for the full seismograph: an iPhone on its side, with the tabs down the left edge, the trace filling the height of the screen and the readings beside it" loading="lazy" decoding="async" width="552" height="1200">
     <img src="/assets/images/apps/seismometer/8.png" alt="Learn the science of earthquakes: Lesson 1 of 6, How a seismometer works, with a diagram of a weight on a spring staying still while the ground and frame move" loading="lazy" decoding="async" width="552" height="1200">
   </div>
-  <p class="app-cta"><button type="button" class="btn btn-primary" data-store-trigger aria-haspopup="dialog" aria-controls="store-modal">Get Seismometer</button></p>
+  <p class="app-cta"><a class="btn btn-primary" href="{{ page.app_store_url }}">Get Seismometer</a></p>
 </section>
 
 <!-- FAQ -->
@@ -163,22 +162,7 @@ last_updated: 2026-11-26
     </div>
     <div class="support-card">
       <h3>🔄 Version & updates</h3>
-      <p>Version 1.0.0. Last updated: <time datetime="{{ page.last_updated }}">{{ page.last_updated }}</time>. Coming to the App Store soon.</p>
+      <p>Version 1.0.0. Last updated: <time datetime="{{ page.last_updated }}">{{ page.last_updated }}</time>. See the App Store for release notes.</p>
     </div>
   </div>
 </section>
-
-<!-- COMING SOON POPUP -->
-<div class="store-modal" id="store-modal" role="dialog" aria-modal="true" aria-labelledby="store-modal-title" aria-describedby="store-modal-desc" hidden>
-  <div class="store-modal-backdrop" data-store-close></div>
-  <div class="store-modal-card" role="document">
-    <button type="button" class="store-modal-close" aria-label="Close" data-store-close>&times;</button>
-    <h2 class="store-modal-title" id="store-modal-title">📈 Coming soon</h2>
-    <p class="store-modal-subtitle" id="store-modal-desc">Seismometer isn't on the App Store just yet. It will be available for iPhone and iPad soon, so please check back.</p>
-    <div class="store-choices">
-      <button type="button" class="store-choice" data-store-close style="width: 100%; justify-content: center; font: inherit; cursor: pointer;">
-        <span class="store-choice-name">Got it</span>
-      </button>
-    </div>
-  </div>
-</div>
